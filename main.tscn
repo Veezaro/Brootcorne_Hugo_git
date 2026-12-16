@@ -9,7 +9,7 @@
 script = ExtResource("1_1bvp3")
 
 [node name="Character" parent="." unique_id=798432289 instance=ExtResource("1_h2yge")]
-position = Vector2(594, 569)
+position = Vector2(588, 563)
 
 [node name="HUD" parent="." unique_id=1755978120 instance=ExtResource("2_1bvp3")]
 
