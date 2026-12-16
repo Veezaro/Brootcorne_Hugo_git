@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dsqgpbsntgs07"]
+
+[ext_resource type="Texture2D" uid="uid://cor4me37qeajc" path="res://Assets/CharacterSprite.png" id="1_glpr6"]
+[ext_resource type="Script" uid="uid://dhvhhmg5el1nk" path="res://character.gd" id="1_pjt0s"]
+
+[node name="Character" type="Area2D" unique_id=798432289]
+script = ExtResource("1_pjt0s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=263981958]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=513794526]
+position = Vector2(-23.75, 16.5)
+rotation = -3.15984
+scale = Vector2(0.5388349, 0.60714287)
+texture = ExtResource("1_glpr6")

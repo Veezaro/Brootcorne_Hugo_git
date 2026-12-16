@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bmoe8tv7mch88"]
+
+[ext_resource type="Script" uid="uid://m08r1h657qnx" path="res://hud.gd" id="1_37p78"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1755978120]
+script = ExtResource("1_37p78")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1879808358]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Score : 0"
+
+[node name="LivesLabel" type="Label" parent="." unique_id=1632737971]
+unique_name_in_owner = true
+offset_left = 1093.0
+offset_top = 5.0
+offset_right = 1147.0
+offset_bottom = 28.0
+text = "Vies : 5"
+
+[node name="StartButton" type="Button" parent="." unique_id=1170805412]
+unique_name_in_owner = true
+offset_left = 529.0
+offset_top = 269.0
+offset_right = 575.0
+offset_bottom = 300.0
+text = "Start"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
