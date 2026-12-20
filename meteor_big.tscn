@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b4r76756ur2i1"]
+
+[ext_resource type="Texture2D" uid="uid://chp0tso44cgrf" path="res://Assets/meteorBrown_big4.png" id="1_c3y43"]
+[ext_resource type="Script" uid="uid://cxik6ok65u1jn" path="res://meteor_big.gd" id="1_r6bm4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nvflc"]
+
+[node name="MeteorBig" type="Area2D" unique_id=318924840]
+script = ExtResource("1_r6bm4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1840375430]
+scale = Vector2(0.88, 0.8888889)
+texture = ExtResource("1_c3y43")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=283528074]
+scale = Vector2(3.9166667, 3.9166667)
+shape = SubResource("CircleShape2D_nvflc")

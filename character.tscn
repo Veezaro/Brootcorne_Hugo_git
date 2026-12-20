@@ -15,9 +15,7 @@ rotation = -3.15984
 scale = Vector2(0.5388349, 0.60714287)
 texture = ExtResource("1_glpr6")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=263981958]
-position = Vector2(-0.03386545, 1.6467822)
-rotation = -3.1253977
-scale = Vector2(6.532382, 5.797907)
-skew = 0.0043652058
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=263981958]
+position = Vector2(-1.9999375, -0.9999375)
+scale = Vector2(3.52, 3.5199995)
 shape = SubResource("CircleShape2D_pjt0s")
