@@ -25,13 +25,12 @@ mouse_filter = 2
 texture = ExtResource("3_lquwl")
 stretch_mode = 1
 
-[node name="MeteorSpawner" type="Marker2D" parent="." unique_id=2129492278]
+[node name="BigMeteorSpawner" type="Marker2D" parent="." unique_id=2129492278]
 position = Vector2(150, -49)
 script = ExtResource("5_lquwl")
 scene_to_spawn = ExtResource("6_7mycd")
 
-[node name="Timer" type="Timer" parent="MeteorSpawner" unique_id=892845474]
-wait_time = 15.0
+[node name="Timer" type="Timer" parent="BigMeteorSpawner" unique_id=892845474]
 autostart = true
 
-[connection signal="timeout" from="MeteorSpawner/Timer" to="MeteorSpawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="BigMeteorSpawner/Timer" to="BigMeteorSpawner" method="_on_spawn_timer_timeout"]

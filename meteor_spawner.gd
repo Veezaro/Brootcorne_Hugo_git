@@ -24,3 +24,8 @@ func spawn_one_meteor():
 	big_meteor.global_position = meteor_spawner.global_position
 	get_parent().add_child(big_meteor)
 	
+	var screen: Rect2 = get_viewport_rect()
+	
+	position.x = randf_range(screen.position.x,screen.end.x)
+	
+	
