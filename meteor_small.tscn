@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://dhklqubodcxsy"]
 
+[ext_resource type="Script" uid="uid://dhki6ukanfy4l" path="res://meteor_small.gd" id="1_1xhx3"]
 [ext_resource type="Texture2D" uid="uid://d1yqmd073hv34" path="res://Assets/meteorBrown_small1.png" id="1_kkesa"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nvflc"]
 
 [node name="MeteorSmall" type="Area2D" unique_id=430459227]
+script = ExtResource("1_1xhx3")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1553930916]
 texture = ExtResource("1_kkesa")

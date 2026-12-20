@@ -1,6 +1,6 @@
 extends Marker2D
 
-@onready var meteor_spawner: Marker2D = $"."
+@onready var small_meteor_spawner: Marker2D = $"."
 
 @export var scene_to_spawn: PackedScene
 
@@ -19,13 +19,11 @@ func _on_spawn_timer_timeout() -> void:
 
 func spawn_one_meteor():
 	
-	var big_meteor = scene_to_spawn.instantiate()
+	var small_meteor = scene_to_spawn.instantiate()
 	
-	big_meteor.global_position = meteor_spawner.global_position
-	get_parent().add_child(big_meteor)
+	small_meteor.global_position = small_meteor_spawner.global_position
+	get_parent().add_child(small_meteor)
 	
 	var screen: Rect2 = get_viewport_rect()
 	
 	position.x = randf_range(screen.position.x,screen.end.x)
-	
-	
