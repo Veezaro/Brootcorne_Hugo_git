@@ -2,7 +2,10 @@ extends Node2D
 
 @onready var character: Area2D = $Character
 @onready var hud: CanvasLayer = $HUD
-
+@onready var big_meteor_timer: Timer = $BigMeteorSpawner/BigMeteorTimer
+@onready var small_meteor_timer: Timer = $SmallMeteorSpawner/SmallMeteorTimer
+@onready var score_timer: Timer = $ScoreTimer
+var score: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,3 +15,18 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+func _on_start_button_pressed() -> void:
+	
+	$BigMeteorSpawner/BigMeteorTimer.start()
+	$SmallMeteorSpawner/SmallMeteorTimer.start()
+	$ScoreTimer.start()
+	
+func game_over():
+	$BigMeteorSpawner.stop()
+	$SmallMeteorSpawner.stop()
+	$ScoreTimer.stop()
+	
+
+func _on_score_timer_timeout() -> void:
+	score += 1

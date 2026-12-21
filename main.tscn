@@ -32,16 +32,21 @@ position = Vector2(150, -49)
 script = ExtResource("5_lquwl")
 scene_to_spawn = ExtResource("6_7mycd")
 
-[node name="Timer" type="Timer" parent="BigMeteorSpawner" unique_id=892845474]
+[node name="BigMeteorTimer" type="Timer" parent="BigMeteorSpawner" unique_id=892845474]
 wait_time = 5.0
-autostart = true
 
 [node name="SmallMeteorSpawner" type="Marker2D" parent="." unique_id=290448437]
+position = Vector2(45, -53)
 script = ExtResource("7_272bh")
 scene_to_spawn = ExtResource("8_5vw27")
 
-[node name="Timer" type="Timer" parent="SmallMeteorSpawner" unique_id=284500290]
-autostart = true
+[node name="SmallMeteorTimer" type="Timer" parent="SmallMeteorSpawner" unique_id=284500290]
 
-[connection signal="timeout" from="BigMeteorSpawner/Timer" to="BigMeteorSpawner" method="_on_spawn_timer_timeout"]
-[connection signal="timeout" from="SmallMeteorSpawner/Timer" to="SmallMeteorSpawner" method="_on_spawn_timer_timeout"]
+[node name="ScoreTimer" type="Timer" parent="." unique_id=2126944606]
+
+[connection signal="pressed" from="HUD/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="timeout" from="BigMeteorSpawner/BigMeteorTimer" to="BigMeteorSpawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="SmallMeteorSpawner/SmallMeteorTimer" to="SmallMeteorSpawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]
+
+[editable path="HUD"]
