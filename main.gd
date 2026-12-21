@@ -24,8 +24,8 @@ func _on_start_button_pressed() -> void:
 	$ScoreTimer.start()
 	
 func game_over():
-	$BigMeteorSpawner.stop()
-	$SmallMeteorSpawner.stop()
+	$BigMeteorSpawner/BigMeteorTimer.stop()
+	$SmallMeteorSpawner/SmallMeteorTimer.stop()
 	$ScoreTimer.stop()
 	
 
@@ -36,4 +36,9 @@ func _on_score_timer_timeout() -> void:
 func take_damage(instanceID: int) -> void:
 	lives -= instance_from_id(instanceID).damage
 	instance_from_id(instanceID).on_being_hit(instanceID)
+	
+	if lives <= 0:
+		lives = 0
+		game_over()
+		
 	$HUD.update_lives(lives)
