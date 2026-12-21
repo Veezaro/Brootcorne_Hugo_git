@@ -3,6 +3,7 @@ class_name big_meteor
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
+@onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 @export var speed: float = 100
 @export var damage: int = 3
@@ -24,7 +25,11 @@ func on_being_hit(instanceID: int):
 	if (get_instance_id() != instanceID):
 		return
 	
+	audio_stream_player_2d.play()
 	do_damage.emit(damage)
+	
 	set_process(false)
 	visible = false
+	
+	await audio_stream_player_2d.finished
 	queue_free()
