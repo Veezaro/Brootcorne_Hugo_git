@@ -35,4 +35,5 @@ func _on_score_timer_timeout() -> void:
 
 func take_damage(instanceID: int) -> void:
 	lives -= instance_from_id(instanceID).damage
+	instance_from_id(instanceID).on_being_hit(instanceID)
 	$HUD.update_lives(lives)
