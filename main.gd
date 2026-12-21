@@ -18,7 +18,10 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_start_button_pressed() -> void:
-	
+	lives = 5
+	score = 0
+	$HUD.update_score(score)
+	$HUD.update_lives(lives)
 	$BigMeteorSpawner/BigMeteorTimer.start()
 	$SmallMeteorSpawner/SmallMeteorTimer.start()
 	$ScoreTimer.start()
