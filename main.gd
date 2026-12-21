@@ -22,12 +22,13 @@ func _on_start_button_pressed() -> void:
 	$BigMeteorSpawner/BigMeteorTimer.start()
 	$SmallMeteorSpawner/SmallMeteorTimer.start()
 	$ScoreTimer.start()
+	$HUD.show_message("Don't touch the meteors and try to collects some ores !")
 	
 func game_over():
 	$BigMeteorSpawner/BigMeteorTimer.stop()
 	$SmallMeteorSpawner/SmallMeteorTimer.stop()
 	$ScoreTimer.stop()
-	
+	$HUD.show_game_over()
 
 func _on_score_timer_timeout() -> void:
 	score += 1

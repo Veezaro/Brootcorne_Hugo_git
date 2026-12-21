@@ -21,6 +21,21 @@ offset_bottom = 23.0
 grow_horizontal = 0
 text = "Vies : 5"
 
+[node name="Message" type="Label" parent="." unique_id=1330754706]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Explorer of the belt : A TP Project
+By Brootcorne Hugo"
+
+[node name="MessageTimer" type="Timer" parent="Message" unique_id=1961380448]
+wait_time = 2.0
+one_shot = true
+
 [node name="StartButton" type="Button" parent="." unique_id=1170805412]
 unique_name_in_owner = true
 anchors_preset = 8
