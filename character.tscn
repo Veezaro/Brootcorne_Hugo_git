@@ -19,3 +19,5 @@ texture = ExtResource("1_glpr6")
 position = Vector2(-1.9999375, -0.9999375)
 scale = Vector2(3.52, 3.5199995)
 shape = SubResource("CircleShape2D_pjt0s")
+
+[connection signal="area_entered" from="." to="." method="on_collision_with_something"]

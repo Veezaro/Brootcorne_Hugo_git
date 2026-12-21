@@ -7,6 +7,9 @@ extends Area2D
 @export var damage: int = 1
 
 # Called when the node enters the scene tree for the first time.
+signal do_damage(damage:int)
+
+# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
 
@@ -15,3 +18,12 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	
 	position.y += speed * delta
+
+func on_being_hit(instanceID: int):
+	if (get_instance_id() != instanceID):
+		return
+	
+	do_damage.emit(damage)
+	set_process(false)
+	visible = false
+	queue_free()

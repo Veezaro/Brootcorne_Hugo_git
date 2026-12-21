@@ -10,7 +10,7 @@ var lives: int = 5
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	$Character.on_collision_entered.connect(take_damage)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -32,3 +32,7 @@ func game_over():
 func _on_score_timer_timeout() -> void:
 	score += 1
 	$HUD.update_score(score)
+
+func take_damage(instanceID: int) -> void:
+	lives -= instance_from_id(instanceID).damage
+	$HUD.update_lives(lives)
