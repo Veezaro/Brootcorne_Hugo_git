@@ -4,7 +4,6 @@ extends CanvasLayer
 @onready var lives_label: Label = %LivesLabel
 @onready var start_button: Button = %StartButton
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -17,3 +16,6 @@ func _process(delta: float) -> void:
 
 func _on_start_button_pressed() -> void:
 	pass # Replace with function body.
+	
+func update_score(score):
+	$ScoreLabel.text = "Score :" + str(score)

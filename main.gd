@@ -30,3 +30,4 @@ func game_over():
 
 func _on_score_timer_timeout() -> void:
 	score += 1
+	$HUD.update_score(score)
