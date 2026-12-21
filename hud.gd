@@ -15,7 +15,8 @@ func _process(delta: float) -> void:
 
 
 func _on_start_button_pressed() -> void:
-	pass # Replace with function body.
+	%StartButton.hide()
+	
 	
 func update_score(score):
 	%ScoreLabel.text = "Score :" + str(score)
