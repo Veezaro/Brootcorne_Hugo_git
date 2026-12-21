@@ -18,4 +18,7 @@ func _on_start_button_pressed() -> void:
 	pass # Replace with function body.
 	
 func update_score(score):
-	$ScoreLabel.text = "Score :" + str(score)
+	%ScoreLabel.text = "Score :" + str(score)
+
+func update_lives(lives):
+	%LivesLabel.text = "Lives :" + str(lives)

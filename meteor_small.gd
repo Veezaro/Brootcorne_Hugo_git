@@ -4,6 +4,7 @@ extends Area2D
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 
 @export var speed: float = 300.0
+@export var damage: int = 1
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

@@ -6,6 +6,7 @@ extends Node2D
 @onready var small_meteor_timer: Timer = $SmallMeteorSpawner/SmallMeteorTimer
 @onready var score_timer: Timer = $ScoreTimer
 var score: int = 0
+var lives: int = 5
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
