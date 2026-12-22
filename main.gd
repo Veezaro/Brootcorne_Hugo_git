@@ -46,5 +46,7 @@ func take_damage(instanceID: int) -> void:
 	if lives <= 0:
 		lives = 0
 		game_over()
+	elif lives == 1:
+		$HUD.show_message("ATTENTION ! DANGER !")
 		
 	$HUD.update_lives(lives)
