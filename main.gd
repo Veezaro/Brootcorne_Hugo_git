@@ -5,8 +5,13 @@ extends Node2D
 @onready var big_meteor_timer: Timer = $BigMeteorSpawner/BigMeteorTimer
 @onready var small_meteor_timer: Timer = $SmallMeteorSpawner/SmallMeteorTimer
 @onready var score_timer: Timer = $ScoreTimer
+@onready var health_spawner: Timer = $HealthSpawner/HealthSpawner
+
+#Parameters
+
 var score: int = 0
 var lives: int = 5
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -24,6 +29,7 @@ func _on_start_button_pressed() -> void:
 	$HUD.update_lives(lives)
 	$BigMeteorSpawner/BigMeteorTimer.start()
 	$SmallMeteorSpawner/SmallMeteorTimer.start()
+	$HealthSpawner/HealthSpawner.start()
 	$ScoreTimer.start()
 	$HUD.show_message("Don't touch the meteors and try to collects some ores !")
 	$Character.visible = true
@@ -50,3 +56,4 @@ func take_damage(instanceID: int) -> void:
 		$HUD.show_message("ATTENTION ! DANGER !")
 		
 	$HUD.update_lives(lives)
+	

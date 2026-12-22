@@ -20,9 +20,9 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	
-	position.x += speed * delta
+	position.x -= speed * delta
 
-func on_being_hit(instanceID: int):
+func on_being_heal(instanceID: int):
 	if (get_instance_id() != instanceID):
 		return
 	

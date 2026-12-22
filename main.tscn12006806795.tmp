@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://p03tilp8x5eg"]
+
+[ext_resource type="Script" uid="uid://bk6rynd8110fx" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dsqgpbsntgs07" path="res://character.tscn" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bmoe8tv7mch88" path="res://hud.tscn" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cq4257e05ck0c" path="res://Assets/Starfield_02-1024x1024.png" id="3_lquwl"]
+[ext_resource type="Script" uid="uid://dh4hu8jkrpprx" path="res://big_meteor_spawner.gd" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://b4r76756ur2i1" path="res://meteor_big.tscn" id="6_7mycd"]
+[ext_resource type="Script" uid="uid://cd6yhyt1i241h" path="res://small_meteor_spawner.gd" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://dhklqubodcxsy" path="res://meteor_small.tscn" id="8_5vw27"]
+[ext_resource type="Script" uid="uid://dfax2rmk6vue0" path="res://health_spawner.gd" id="9_kek77"]
+[ext_resource type="PackedScene" uid="uid://b4nljyq10pvn3" path="res://health.tscn" id="10_4c57u"]
+
+[node name="Main" type="Node2D" unique_id=496704028]
+script = ExtResource("1_1bvp3")
+
+[node name="Character" parent="." unique_id=798432289 instance=ExtResource("1_h2yge")]
+position = Vector2(588, 563)
+
+[node name="HUD" parent="." unique_id=1755978120 instance=ExtResource("2_1bvp3")]
+
+[node name="StartButton" parent="HUD" index="3" unique_id=1170805412]
+offset_left = -100.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = 50.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1245371894]
+z_index = -50
+offset_left = -14.0
+offset_top = -27.0
+offset_right = 1166.0
+offset_bottom = 997.0
+mouse_filter = 2
+texture = ExtResource("3_lquwl")
+stretch_mode = 1
+
+[node name="BigMeteorSpawner" type="Marker2D" parent="." unique_id=2129492278]
+position = Vector2(150, -49)
+script = ExtResource("5_lquwl")
+scene_to_spawn = ExtResource("6_7mycd")
+
+[node name="BigMeteorTimer" type="Timer" parent="BigMeteorSpawner" unique_id=892845474]
+wait_time = 2.0
+
+[node name="SmallMeteorSpawner" type="Marker2D" parent="." unique_id=290448437]
+position = Vector2(45, -53)
+script = ExtResource("7_272bh")
+scene_to_spawn = ExtResource("8_5vw27")
+
+[node name="SmallMeteorTimer" type="Timer" parent="SmallMeteorSpawner" unique_id=284500290]
+wait_time = 0.5
+
+[node name="ScoreTimer" type="Timer" parent="." unique_id=2126944606]
+
+[node name="HealthSpawner" type="Marker2D" parent="." unique_id=481480044]
+position = Vector2(1177, 55)
+scale = Vector2(3, -6)
+script = ExtResource("9_kek77")
+scene_to_spawn = ExtResource("10_4c57u")
+
+[node name="HealthSpawner" type="Timer" parent="HealthSpawner" unique_id=1228047234]
+wait_time = 10.0
+
+[connection signal="timeout" from="HUD/Message/MessageTimer" to="HUD" method="_on_message_timer_timeout"]
+[connection signal="pressed" from="HUD/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="timeout" from="BigMeteorSpawner/BigMeteorTimer" to="BigMeteorSpawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="SmallMeteorSpawner/SmallMeteorTimer" to="SmallMeteorSpawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]
+[connection signal="timeout" from="HealthSpawner/HealthSpawner" to="HealthSpawner" method="_on_health_spawner_timeout"]
+
+[editable path="HUD"]
