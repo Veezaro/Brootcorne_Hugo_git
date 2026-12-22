@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b4nljyq10pvn3"]
 
 [ext_resource type="Texture2D" uid="uid://c8ge2ryp5mgur" path="res://Assets/powerupGreen_bolt.png" id="1_ledv5"]
+[ext_resource type="AudioStream" uid="uid://c2l6b2moa56wo" path="res://Assets/forceField_002.ogg" id="2_bydfv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvflc"]
 
@@ -12,3 +13,6 @@ texture = ExtResource("1_ledv5")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1280904634]
 scale = Vector2(1.6493064, 1.6493064)
 shape = SubResource("RectangleShape2D_nvflc")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1992662114]
+stream = ExtResource("2_bydfv")
