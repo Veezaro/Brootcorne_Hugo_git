@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://b4nljyq10pvn3"]
 
+[ext_resource type="Script" uid="uid://blbp3tfbklcwm" path="res://health.gd" id="1_7e838"]
 [ext_resource type="Texture2D" uid="uid://c8ge2ryp5mgur" path="res://Assets/powerupGreen_bolt.png" id="1_ledv5"]
 [ext_resource type="AudioStream" uid="uid://c2l6b2moa56wo" path="res://Assets/forceField_002.ogg" id="2_bydfv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvflc"]
 
 [node name="Health" type="Area2D" unique_id=1620957418]
+script = ExtResource("1_7e838")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=591636100]
 texture = ExtResource("1_ledv5")
