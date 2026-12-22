@@ -39,7 +39,7 @@ script = ExtResource("5_lquwl")
 scene_to_spawn = ExtResource("6_7mycd")
 
 [node name="BigMeteorTimer" type="Timer" parent="BigMeteorSpawner" unique_id=892845474]
-wait_time = 5.0
+wait_time = 2.0
 
 [node name="SmallMeteorSpawner" type="Marker2D" parent="." unique_id=290448437]
 position = Vector2(45, -53)
@@ -47,6 +47,7 @@ script = ExtResource("7_272bh")
 scene_to_spawn = ExtResource("8_5vw27")
 
 [node name="SmallMeteorTimer" type="Timer" parent="SmallMeteorSpawner" unique_id=284500290]
+wait_time = 0.5
 
 [node name="ScoreTimer" type="Timer" parent="." unique_id=2126944606]
 
