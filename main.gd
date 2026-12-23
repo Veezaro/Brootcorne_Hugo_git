@@ -38,6 +38,7 @@ func _on_start_button_pressed() -> void:
 	$HUD.show_message("Don't touch the meteors and try to collects some points !")
 	$Character.visible = true
 	$Character.position = $StartPosition.position
+	$Character._process(true)
 	
 func game_over():
 	$BigMeteorSpawner/BigMeteorTimer.stop()
@@ -46,6 +47,7 @@ func game_over():
 	$PointsSpawner/PointsTimer.stop()
 	$ScoreTimer.stop()
 	$Character.visible = false
+	$Character._process(false)
 	$HUD.show_game_over()
 
 func _on_score_timer_timeout() -> void:
