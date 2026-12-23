@@ -21,6 +21,9 @@ position = Vector2(588, 563)
 
 [node name="HUD" parent="." unique_id=1755978120 instance=ExtResource("2_1bvp3")]
 
+[node name="LivesLabel" parent="HUD" index="1" unique_id=1632737971]
+text = "Lives : 5/5"
+
 [node name="StartButton" parent="HUD" index="3" unique_id=1170805412]
 offset_left = -100.0
 offset_top = -50.0
