@@ -32,7 +32,7 @@ func _on_start_button_pressed() -> void:
 	$SmallMeteorSpawner/SmallMeteorTimer.start()
 	$HealthSpawner/HealthSpawner.start()
 	$ScoreTimer.start()
-	$HUD.show_message("Don't touch the meteors and try to collects some ores !")
+	$HUD.show_message("Don't touch the meteors and try to collects some points !")
 	$Character.visible = true
 	
 func game_over():
@@ -64,6 +64,10 @@ func take_healing(instanceID: int) -> void:
 	
 	lives += object.healing
 	object.on_being_heal(instanceID)
+	
+	if lives >= 5:
+		lives = 5
+	
 	$HUD.update_lives(lives)
 	
 
