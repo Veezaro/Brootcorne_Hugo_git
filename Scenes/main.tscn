@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://dhklqubodcxsy" path="res://Scenes/meteor_small.tscn" id="8_5vw27"]
 [ext_resource type="Script" uid="uid://dfax2rmk6vue0" path="res://health_spawner.gd" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://b4nljyq10pvn3" path="res://Scenes/health.tscn" id="10_4c57u"]
+[ext_resource type="Script" uid="uid://c6i78fduqts44" path="res://points_spawner.gd" id="11_d1ilt"]
 
 [node name="Main" type="Node2D" unique_id=496704028]
 script = ExtResource("1_1bvp3")
@@ -59,14 +60,22 @@ scale = Vector2(3, -6)
 script = ExtResource("9_kek77")
 scene_to_spawn = ExtResource("10_4c57u")
 
-[node name="HealthSpawner" type="Timer" parent="HealthSpawner" unique_id=1228047234]
+[node name="HealthTimer" type="Timer" parent="HealthSpawner" unique_id=1228047234]
 wait_time = 10.0
+
+[node name="PointsSpawner" type="Marker2D" parent="." unique_id=1216912815]
+position = Vector2(-43, 32)
+script = ExtResource("11_d1ilt")
+
+[node name="PointsTimer" type="Timer" parent="PointsSpawner" unique_id=844494961]
+wait_time = 5.0
 
 [connection signal="timeout" from="HUD/Message/MessageTimer" to="HUD" method="_on_message_timer_timeout"]
 [connection signal="pressed" from="HUD/StartButton" to="." method="_on_start_button_pressed"]
 [connection signal="timeout" from="BigMeteorSpawner/BigMeteorTimer" to="BigMeteorSpawner" method="_on_spawn_timer_timeout"]
 [connection signal="timeout" from="SmallMeteorSpawner/SmallMeteorTimer" to="SmallMeteorSpawner" method="_on_spawn_timer_timeout"]
 [connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]
-[connection signal="timeout" from="HealthSpawner/HealthSpawner" to="HealthSpawner" method="_on_health_spawner_timeout"]
+[connection signal="timeout" from="HealthSpawner/HealthTimer" to="HealthSpawner" method="_on_health_spawner_timeout"]
+[connection signal="timeout" from="PointsSpawner/PointsTimer" to="PointsSpawner" method="_on_points_timer_timeout"]
 
 [editable path="HUD"]
