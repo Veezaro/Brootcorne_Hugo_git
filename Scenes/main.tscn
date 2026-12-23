@@ -17,7 +17,7 @@
 script = ExtResource("1_1bvp3")
 
 [node name="Character" parent="." unique_id=798432289 instance=ExtResource("1_h2yge")]
-position = Vector2(588, 563)
+position = Vector2(576, 589)
 
 [node name="HUD" parent="." unique_id=1755978120 instance=ExtResource("2_1bvp3")]
 
@@ -74,6 +74,9 @@ scene_to_spawn = ExtResource("12_6iyac")
 
 [node name="PointsTimer" type="Timer" parent="PointsSpawner" unique_id=844494961]
 wait_time = 5.0
+
+[node name="StartPosition" type="Marker2D" parent="." unique_id=1888029792]
+position = Vector2(578, 585)
 
 [connection signal="timeout" from="HUD/Message/MessageTimer" to="HUD" method="_on_message_timer_timeout"]
 [connection signal="pressed" from="HUD/StartButton" to="." method="_on_start_button_pressed"]

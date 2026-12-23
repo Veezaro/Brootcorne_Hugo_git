@@ -8,6 +8,7 @@ class_name Main
 @onready var score_timer: Timer = $ScoreTimer
 @onready var health_timer: Timer = $HealthSpawner/HealthTimer
 @onready var points_timer: Timer = $PointsSpawner/PointsTimer
+@onready var start_position: Marker2D = $StartPosition
 
 #Parameters
 
@@ -36,6 +37,7 @@ func _on_start_button_pressed() -> void:
 	$ScoreTimer.start()
 	$HUD.show_message("Don't touch the meteors and try to collects some points !")
 	$Character.visible = true
+	$Character.position = $StartPosition.position
 	
 func game_over():
 	$BigMeteorSpawner/BigMeteorTimer.stop()

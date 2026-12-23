@@ -6,7 +6,7 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nvflc"]
 
-[node name="MeteorBig" type="Area2D" unique_id=318924840]
+[node name="MeteorBig" type="Area2D" unique_id=318924840 groups=["ObjectType"]]
 script = ExtResource("1_43ns1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1840375430]
