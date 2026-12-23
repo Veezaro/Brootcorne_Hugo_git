@@ -38,6 +38,7 @@ func _on_start_button_pressed() -> void:
 func game_over():
 	$BigMeteorSpawner/BigMeteorTimer.stop()
 	$SmallMeteorSpawner/SmallMeteorTimer.stop()
+	$HealthSpawner/HealthSpawner.stop()
 	$ScoreTimer.stop()
 	$Character.visible = false
 	$HUD.show_game_over()

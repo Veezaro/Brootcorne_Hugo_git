@@ -24,7 +24,7 @@ func update_score(score):
 	%ScoreLabel.text = "Score :" + str(score)
 
 func update_lives(lives):
-	%LivesLabel.text = "Lives :" + str(lives)
+	%LivesLabel.text = "Lives :" + str(lives) +"/5"
 
 func show_message(text):
 	$Message.text = text
