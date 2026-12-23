@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bmoe8tv7mch88"]
 
-[ext_resource type="Script" uid="uid://m08r1h657qnx" path="res://hud.gd" id="1_37p78"]
+[ext_resource type="Script" uid="uid://m08r1h657qnx" path="res://hud.gd" id="1_e0onf"]
 
 [node name="HUD" type="CanvasLayer" unique_id=1755978120]
-script = ExtResource("1_37p78")
+script = ExtResource("1_e0onf")
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=1879808358]
 unique_name_in_owner = true

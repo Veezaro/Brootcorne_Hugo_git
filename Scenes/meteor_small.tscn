@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://dhklqubodcxsy"]
 
-[ext_resource type="Script" uid="uid://dhki6ukanfy4l" path="res://meteor_small.gd" id="1_1xhx3"]
-[ext_resource type="Texture2D" uid="uid://d1yqmd073hv34" path="res://Assets/meteorBrown_small1.png" id="1_kkesa"]
-[ext_resource type="AudioStream" uid="uid://doocx2aomryxj" path="res://Assets/lowFrequency_explosion_001.ogg" id="3_bc8os"]
+[ext_resource type="Script" uid="uid://dhki6ukanfy4l" path="res://meteor_small.gd" id="1_b2j7q"]
+[ext_resource type="Texture2D" uid="uid://d1yqmd073hv34" path="res://Assets/Sprites/meteorBrown_small1.png" id="2_tqjfv"]
+[ext_resource type="AudioStream" uid="uid://doocx2aomryxj" path="res://Assets/Sounds/lowFrequency_explosion_001.ogg" id="3_yjucy"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nvflc"]
 
 [node name="MeteorSmall" type="Area2D" unique_id=430459227]
-script = ExtResource("1_1xhx3")
+script = ExtResource("1_b2j7q")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1553930916]
-texture = ExtResource("1_kkesa")
+texture = ExtResource("2_tqjfv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1183548496]
 shape = SubResource("CircleShape2D_nvflc")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=262423417]
-stream = ExtResource("3_bc8os")
+stream = ExtResource("3_yjucy")

@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://p03tilp8x5eg"]
 
 [ext_resource type="Script" uid="uid://bk6rynd8110fx" path="res://main.gd" id="1_1bvp3"]
-[ext_resource type="PackedScene" uid="uid://dsqgpbsntgs07" path="res://character.tscn" id="1_h2yge"]
-[ext_resource type="PackedScene" uid="uid://bmoe8tv7mch88" path="res://hud.tscn" id="2_1bvp3"]
-[ext_resource type="Texture2D" uid="uid://cq4257e05ck0c" path="res://Assets/Starfield_02-1024x1024.png" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://dsqgpbsntgs07" path="res://Scenes/character.tscn" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bmoe8tv7mch88" path="res://Scenes/hud.tscn" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cq4257e05ck0c" path="res://Assets/Sprites/Starfield_02-1024x1024.png" id="3_lquwl"]
 [ext_resource type="Script" uid="uid://dh4hu8jkrpprx" path="res://big_meteor_spawner.gd" id="5_lquwl"]
-[ext_resource type="PackedScene" uid="uid://b4r76756ur2i1" path="res://meteor_big.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b4r76756ur2i1" path="res://Scenes/meteor_big.tscn" id="6_7mycd"]
 [ext_resource type="Script" uid="uid://cd6yhyt1i241h" path="res://small_meteor_spawner.gd" id="7_272bh"]
-[ext_resource type="PackedScene" uid="uid://dhklqubodcxsy" path="res://meteor_small.tscn" id="8_5vw27"]
+[ext_resource type="PackedScene" uid="uid://dhklqubodcxsy" path="res://Scenes/meteor_small.tscn" id="8_5vw27"]
 [ext_resource type="Script" uid="uid://dfax2rmk6vue0" path="res://health_spawner.gd" id="9_kek77"]
-[ext_resource type="PackedScene" uid="uid://b4nljyq10pvn3" path="res://health.tscn" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://b4nljyq10pvn3" path="res://Scenes/health.tscn" id="10_4c57u"]
 
 [node name="Main" type="Node2D" unique_id=496704028]
 script = ExtResource("1_1bvp3")

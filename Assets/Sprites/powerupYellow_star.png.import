@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8ge2ryp5mgur"
-path="res://.godot/imported/powerupGreen_bolt.png-1ab78996806cd581505123dbe20abc9b.ctex"
+uid="uid://bhcfv8xhe63v5"
+path="res://.godot/imported/powerupYellow_star.png-b08c1a3b5d992fb6cb203aff227ae56e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/powerupGreen_bolt.png"
-dest_files=["res://.godot/imported/powerupGreen_bolt.png-1ab78996806cd581505123dbe20abc9b.ctex"]
+source_file="res://Assets/Sprites/powerupYellow_star.png"
+dest_files=["res://.godot/imported/powerupYellow_star.png-b08c1a3b5d992fb6cb203aff227ae56e.ctex"]
 
 [params]
 

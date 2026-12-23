@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://b4nljyq10pvn3"]
 
-[ext_resource type="Script" uid="uid://blbp3tfbklcwm" path="res://health.gd" id="1_7e838"]
-[ext_resource type="Texture2D" uid="uid://c8ge2ryp5mgur" path="res://Assets/powerupGreen_bolt.png" id="1_ledv5"]
-[ext_resource type="AudioStream" uid="uid://c2l6b2moa56wo" path="res://Assets/forceField_002.ogg" id="2_bydfv"]
+[ext_resource type="Script" uid="uid://blbp3tfbklcwm" path="res://health.gd" id="1_s36ud"]
+[ext_resource type="Texture2D" uid="uid://c8ge2ryp5mgur" path="res://Assets/Sprites/powerupGreen_bolt.png" id="2_jb86c"]
+[ext_resource type="AudioStream" uid="uid://c2l6b2moa56wo" path="res://Assets/Sounds/forceField_002.ogg" id="3_lk4se"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvflc"]
 
 [node name="Health" type="Area2D" unique_id=1620957418]
-script = ExtResource("1_7e838")
+script = ExtResource("1_s36ud")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=591636100]
-texture = ExtResource("1_ledv5")
+texture = ExtResource("2_jb86c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1280904634]
 scale = Vector2(1.6493064, 1.6493064)
 shape = SubResource("RectangleShape2D_nvflc")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1992662114]
-stream = ExtResource("2_bydfv")
+stream = ExtResource("3_lk4se")

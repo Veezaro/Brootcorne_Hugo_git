@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1yqmd073hv34"
-path="res://.godot/imported/meteorBrown_small1.png-761880bd7b48f211a5dc7e546302c2cb.ctex"
+uid="uid://cq4257e05ck0c"
+path="res://.godot/imported/Starfield_02-1024x1024.png-09a8dff3b12445ff0bda89ba67e24328.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/meteorBrown_small1.png"
-dest_files=["res://.godot/imported/meteorBrown_small1.png-761880bd7b48f211a5dc7e546302c2cb.ctex"]
+source_file="res://Assets/Sprites/Starfield_02-1024x1024.png"
+dest_files=["res://.godot/imported/Starfield_02-1024x1024.png-09a8dff3b12445ff0bda89ba67e24328.ctex"]
 
 [params]
 

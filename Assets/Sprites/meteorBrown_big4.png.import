@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cor4me37qeajc"
-path="res://.godot/imported/CharacterSprite.png-d7483ee9d98efee96577fb36cd790e3f.ctex"
+uid="uid://chp0tso44cgrf"
+path="res://.godot/imported/meteorBrown_big4.png-32b7e36f1dcb028e8447d7973da5d690.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/CharacterSprite.png"
-dest_files=["res://.godot/imported/CharacterSprite.png-d7483ee9d98efee96577fb36cd790e3f.ctex"]
+source_file="res://Assets/Sprites/meteorBrown_big4.png"
+dest_files=["res://.godot/imported/meteorBrown_big4.png-32b7e36f1dcb028e8447d7973da5d690.ctex"]
 
 [params]
 

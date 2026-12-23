@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cq4257e05ck0c"
-path="res://.godot/imported/Starfield_02-1024x1024.png-380537e22d2293ccc6abc7ad3c43e6e1.ctex"
+uid="uid://c8ge2ryp5mgur"
+path="res://.godot/imported/powerupGreen_bolt.png-97b2cfcf1e302a97c3179475ce20a836.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Starfield_02-1024x1024.png"
-dest_files=["res://.godot/imported/Starfield_02-1024x1024.png-380537e22d2293ccc6abc7ad3c43e6e1.ctex"]
+source_file="res://Assets/Sprites/powerupGreen_bolt.png"
+dest_files=["res://.godot/imported/powerupGreen_bolt.png-97b2cfcf1e302a97c3179475ce20a836.ctex"]
 
 [params]
 

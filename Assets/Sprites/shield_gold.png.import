@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ittbv2x2evkp"
-path="res://.godot/imported/shield_gold.png-5df55602dbab92932a90e3548358ead1.ctex"
+path="res://.godot/imported/shield_gold.png-798ef8e460c553aef16d38853c53d70e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/shield_gold.png"
-dest_files=["res://.godot/imported/shield_gold.png-5df55602dbab92932a90e3548358ead1.ctex"]
+source_file="res://Assets/Sprites/shield_gold.png"
+dest_files=["res://.godot/imported/shield_gold.png-798ef8e460c553aef16d38853c53d70e.ctex"]
 
 [params]
 
