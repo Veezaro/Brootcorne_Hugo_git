@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://j8fwcc4jcavh"]
+
+[ext_resource type="Texture2D" uid="uid://bhcfv8xhe63v5" path="res://Assets/Sprites/powerupYellow_star.png" id="1_1dvx4"]
+[ext_resource type="AudioStream" uid="uid://bb15bkjr338hb" path="res://Assets/Sounds/laserRetro_004.ogg" id="2_c4jb2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c4jb2"]
+
+[node name="Points" type="Area2D" unique_id=746246053]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=924156349]
+texture = ExtResource("1_1dvx4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1714040320]
+scale = Vector2(1.6168656, 1.6168656)
+shape = SubResource("RectangleShape2D_c4jb2")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=345778295]
+stream = ExtResource("2_c4jb2")
