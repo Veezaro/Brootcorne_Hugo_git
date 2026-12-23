@@ -6,7 +6,8 @@ class_name Main
 @onready var big_meteor_timer: Timer = $BigMeteorSpawner/BigMeteorTimer
 @onready var small_meteor_timer: Timer = $SmallMeteorSpawner/SmallMeteorTimer
 @onready var score_timer: Timer = $ScoreTimer
-@onready var health_spawner: Timer = $HealthSpawner/HealthSpawner
+@onready var health_timer: Timer = $HealthSpawner/HealthTimer
+@onready var points_timer: Timer = $PointsSpawner/PointsTimer
 
 #Parameters
 
@@ -30,7 +31,8 @@ func _on_start_button_pressed() -> void:
 	$HUD.update_lives(lives)
 	$BigMeteorSpawner/BigMeteorTimer.start()
 	$SmallMeteorSpawner/SmallMeteorTimer.start()
-	$HealthSpawner/HealthSpawner.start()
+	$HealthSpawner/HealthTimer.start()
+	$PointsSpawner/PointsTimer.start()
 	$ScoreTimer.start()
 	$HUD.show_message("Don't touch the meteors and try to collects some points !")
 	$Character.visible = true
@@ -38,7 +40,8 @@ func _on_start_button_pressed() -> void:
 func game_over():
 	$BigMeteorSpawner/BigMeteorTimer.stop()
 	$SmallMeteorSpawner/SmallMeteorTimer.stop()
-	$HealthSpawner/HealthSpawner.stop()
+	$HealthSpawner/HealthTimer.stop()
+	$PointsSpawner/PointsTimer.stop()
 	$ScoreTimer.stop()
 	$Character.visible = false
 	$HUD.show_game_over()
@@ -57,6 +60,9 @@ func hit_object(instanceID: int) -> void:
 		
 		ObjectType.DAMAGE:
 			take_damage(instanceID)
+		ObjectType.POINTS:
+			take_points(instanceID)
+			
 		
 
 func take_healing(instanceID: int) -> void:
@@ -86,4 +92,12 @@ func take_damage(instanceID: int) -> void:
 		$HUD.show_message("ATTENTION ! DANGER !")
 		
 	$HUD.update_lives(lives)
+
+func take_points(instanceID: int) -> void:
 	
+	var object = instance_from_id(instanceID)
+	
+	score += object.scoring
+	object.on_being_scored(instanceID)
+	
+	$HUD.update_score(score)

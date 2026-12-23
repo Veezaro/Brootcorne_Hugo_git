@@ -14,7 +14,7 @@ func _process(delta: float) -> void:
 	pass
 	
 func _on_points_timer_timeout() -> void:
-	pass # Replace with function body.
+	spawn_points()
 
 func spawn_points():
 	

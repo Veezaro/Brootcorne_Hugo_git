@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://dfax2rmk6vue0" path="res://health_spawner.gd" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://b4nljyq10pvn3" path="res://Scenes/health.tscn" id="10_4c57u"]
 [ext_resource type="Script" uid="uid://c6i78fduqts44" path="res://points_spawner.gd" id="11_d1ilt"]
+[ext_resource type="PackedScene" uid="uid://j8fwcc4jcavh" path="res://Scenes/points.tscn" id="12_6iyac"]
 
 [node name="Main" type="Node2D" unique_id=496704028]
 script = ExtResource("1_1bvp3")
@@ -55,7 +56,7 @@ wait_time = 0.5
 [node name="ScoreTimer" type="Timer" parent="." unique_id=2126944606]
 
 [node name="HealthSpawner" type="Marker2D" parent="." unique_id=481480044]
-position = Vector2(1177, 55)
+position = Vector2(1184, 42)
 scale = Vector2(3, -6)
 script = ExtResource("9_kek77")
 scene_to_spawn = ExtResource("10_4c57u")
@@ -66,6 +67,7 @@ wait_time = 10.0
 [node name="PointsSpawner" type="Marker2D" parent="." unique_id=1216912815]
 position = Vector2(-43, 32)
 script = ExtResource("11_d1ilt")
+scene_to_spawn = ExtResource("12_6iyac")
 
 [node name="PointsTimer" type="Timer" parent="PointsSpawner" unique_id=844494961]
 wait_time = 5.0
