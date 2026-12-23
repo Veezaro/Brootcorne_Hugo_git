@@ -1,13 +1,14 @@
 extends Area2D
 class_name big_meteor
 
+
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 @export var speed: float = 100
 @export var damage: int = 3
-
+var object_type = Main.ObjectType.DAMAGE
 
 signal do_damage(damage:int)
 

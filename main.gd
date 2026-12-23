@@ -1,4 +1,5 @@
 extends Node2D
+class_name Main
 
 @onready var character: Area2D = $Character
 @onready var hud: CanvasLayer = $HUD
@@ -11,11 +12,11 @@ extends Node2D
 
 var score: int = 0
 var lives: int = 5
-
+enum ObjectType {HEAL, DAMAGE, POINTS}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$Character.on_collision_entered.connect(take_damage)
+	$Character.on_collision_entered.connect(hit_object)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -45,9 +46,33 @@ func _on_score_timer_timeout() -> void:
 	score += 1
 	$HUD.update_score(score)
 
+func hit_object(instanceID: int) -> void:
+	
+	var object = instance_from_id(instanceID)
+	
+	match object.object_type:
+		ObjectType.HEAL:
+			take_healing(instanceID)
+		
+		ObjectType.DAMAGE:
+			take_damage(instanceID)
+		
+
+func take_healing(instanceID: int) -> void:
+	
+	var object = instance_from_id(instanceID)
+	
+	lives += object.healing
+	object.on_being_heal(instanceID)
+	$HUD.update_lives(lives)
+	
+
 func take_damage(instanceID: int) -> void:
-	lives -= instance_from_id(instanceID).damage
-	instance_from_id(instanceID).on_being_hit(instanceID)
+	
+	var object = instance_from_id(instanceID)
+	
+	lives -= object.damage
+	object.on_being_hit(instanceID)
 	
 	if lives <= 0:
 		lives = 0
