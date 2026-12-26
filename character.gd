@@ -4,7 +4,10 @@ class_name Character
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
+#Signals
+
 signal on_collision_entered(instanceID :int)
+
 #Parameters
 
 @export var speed: float = 500.0

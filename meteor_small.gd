@@ -6,11 +6,14 @@ class_name small_meteor
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
+#Parameters
+
 @export var speed: float = 300.0
 @export var damage: int = 1
 var object_type = Main.ObjectType.DAMAGE
 
-# Called when the node enters the scene tree for the first time.
+#Signals
+
 signal do_damage(damage:int)
 
 # Called when the node enters the scene tree for the first time.
@@ -24,6 +27,7 @@ func _process(delta: float) -> void:
 	position.y += speed * delta
 
 func on_being_hit(instanceID: int):
+	
 	if (get_instance_id() != instanceID):
 		return
 	

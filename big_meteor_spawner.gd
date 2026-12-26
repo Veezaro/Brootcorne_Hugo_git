@@ -15,7 +15,7 @@ func _process(delta: float) -> void:
 
 func _on_spawn_timer_timeout() -> void:
 	spawn_one_meteor()
-	pass # Replace with function body.
+	
 
 func spawn_one_meteor():
 	

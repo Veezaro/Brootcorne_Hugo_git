@@ -15,9 +15,10 @@ func _process(delta: float) -> void:
 
 func _on_spawn_timer_timeout() -> void:
 	spawn_three_meteors()
-	pass # Replace with function body.
+	
 
 func spawn_three_meteors():
+	
 	for i in range(3):
 		var small_meteor = scene_to_spawn.instantiate()
 	

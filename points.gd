@@ -11,6 +11,8 @@ class_name points
 @export var scoring: int = 10
 var object_type = Main.ObjectType.POINTS
 
+#Signals
+
 signal do_scoring(scoring: int)
 
 # Called when the node enters the scene tree for the first time.
@@ -24,6 +26,7 @@ func _process(delta: float) -> void:
 	position.x += speed * delta
 
 func on_being_scored(instanceID: int):
+	
 	if (get_instance_id() != instanceID):
 		return
 	

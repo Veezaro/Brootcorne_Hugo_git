@@ -14,6 +14,9 @@ class_name Main
 
 var score: int = 0
 var lives: int = 5
+
+#Enum
+
 enum ObjectType {HEAL, DAMAGE, POINTS}
 
 # Called when the node enters the scene tree for the first time.

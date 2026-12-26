@@ -6,9 +6,13 @@ class_name big_meteor
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
+#Parameters
+
 @export var speed: float = 100
 @export var damage: int = 3
 var object_type = Main.ObjectType.DAMAGE
+
+#Signals
 
 signal do_damage(damage:int)
 
@@ -23,6 +27,7 @@ func _process(delta: float) -> void:
 	position.y += speed * delta
 
 func on_being_hit(instanceID: int):
+	
 	if (get_instance_id() != instanceID):
 		return
 	
