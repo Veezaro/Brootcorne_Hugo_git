@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dhklqubodcxsy"]
 
-[ext_resource type="Script" uid="uid://dhki6ukanfy4l" path="res://Scripts/meteor_small.gd" id="1_b2j7q"]
+[ext_resource type="Script" uid="uid://dhki6ukanfy4l" path="res://meteor_small.gd" id="1_b2j7q"]
 [ext_resource type="Texture2D" uid="uid://d1yqmd073hv34" path="res://Assets/Sprites/meteorBrown_small1.png" id="2_tqjfv"]
 [ext_resource type="AudioStream" uid="uid://doocx2aomryxj" path="res://Assets/Sounds/lowFrequency_explosion_001.ogg" id="3_yjucy"]
 
